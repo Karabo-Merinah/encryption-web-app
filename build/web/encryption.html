@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>User Form Page </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <p>
+            Kindly enter your sentence for it to be encrypted below.
+        </p>
+        <form action="EncryptionServlet.do" method="POST">
+            <table>
+                <tr>
+                    <td>Plain sentence:</td>
+                    <td><input type="text" name="plainText" required="" placeholder="Enter your plain text"/></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" name="ENCRYPT" /></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
